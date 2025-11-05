@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utilities", "Utilities\Utilities.csproj", "{A508B5D3-D2F4-46A5-8E2E-E4DE2C1594D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Helpers", "Helpers\Helpers.csproj", "{C449EB1F-0AC2-4632-A508-A9459F36A6B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "test", "test\test.csproj", "{50EE5959-2F9B-4349-BC11-CBCF00DB6AE1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A508B5D3-D2F4-46A5-8E2E-E4DE2C1594D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A508B5D3-D2F4-46A5-8E2E-E4DE2C1594D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A508B5D3-D2F4-46A5-8E2E-E4DE2C1594D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A508B5D3-D2F4-46A5-8E2E-E4DE2C1594D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C449EB1F-0AC2-4632-A508-A9459F36A6B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C449EB1F-0AC2-4632-A508-A9459F36A6B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C449EB1F-0AC2-4632-A508-A9459F36A6B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C449EB1F-0AC2-4632-A508-A9459F36A6B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50EE5959-2F9B-4349-BC11-CBCF00DB6AE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50EE5959-2F9B-4349-BC11-CBCF00DB6AE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50EE5959-2F9B-4349-BC11-CBCF00DB6AE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50EE5959-2F9B-4349-BC11-CBCF00DB6AE1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3044CDFA-B162-4285-947E-496620B615BA}
+	EndGlobalSection
+EndGlobal
